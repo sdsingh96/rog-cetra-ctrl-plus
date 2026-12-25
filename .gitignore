@@ -1,0 +1,18 @@
+# Gradle & Build outputs
+.gradle/
+.gradle-home/
+.android-home/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.cxx/
+.kotlin/
+
+# Keystores (keep debug keystore out of public repo; generated locally or configured in Gradle)
+*.jks
+*.keystore
+!cetra-debug.keystore

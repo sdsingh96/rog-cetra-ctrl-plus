@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Watch Circle Background -->
+    <path
+        android:fillColor="#0E1016"
+        android:pathData="M100,100m-98,0a98,98 0,1 1,196 0a98,98 0,1 1,-196 0" />
+    <!-- Title Bar Indicator -->
+    <path
+        android:fillColor="#FF003C"
+        android:pathData="M68,26h64a6,6 0,0 1,0 12h-64a6,6 0,0 1,0 -12z" />
+    <!-- Primary ANC Pill (Selected ROG Red) -->
+    <path
+        android:fillColor="#FF003C"
+        android:pathData="M24,54h46a18,18 0,0 1,0 36h-46a18,18 0,0 1,0 -36z" />
+    <!-- Ambient Pill -->
+    <path
+        android:fillColor="#1E2634"
+        android:pathData="M77,54h46a18,18 0,0 1,0 36h-46a18,18 0,0 1,0 -36z" />
+    <!-- Off Pill -->
+    <path
+        android:fillColor="#1E2634"
+        android:pathData="M130,54h46a18,18 0,0 1,0 36h-46a18,18 0,0 1,0 -36z" />
+    <!-- Secondary Row: Gaming / Dirac / EQ -->
+    <path
+        android:fillColor="#1E2634"
+        android:pathData="M28,100h42a15,15 0,0 1,0 30h-42a15,15 0,0 1,0 -30z" />
+    <path
+        android:fillColor="#B388FF"
+        android:pathData="M79,100h42a15,15 0,0 1,0 30h-42a15,15 0,0 1,0 -30z" />
+    <path
+        android:fillColor="#1E2634"
+        android:pathData="M130,100h42a15,15 0,0 1,0 30h-42a15,15 0,0 1,0 -30z" />
+    <!-- Bottom Edge Button -->
+    <path
+        android:fillColor="#252D3D"
+        android:pathData="M48,146h104a18,18 0,0 1,0 36h-104a18,18 0,0 1,0 -36z" />
+</vector>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ROG Cetra Ctrl+</string>
+    <string name="tile_label">ROG Cetra Ctrl+</string>
+    <string name="tile_description">Toggle ANC, Ambient Sound, Gaming Mode, Dirac Opteo, and EQ presets directly from your wrist.</string>
+    <string name="complication_label">ROG Cetra Ctrl+ Mode &amp; Battery</string>
+</resources>

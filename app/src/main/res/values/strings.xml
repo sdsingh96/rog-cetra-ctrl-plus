@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ROG Cetra Ctrl+</string>
+    <string name="accessibility_service_desc">Optional fallback bridge allowing your Wear OS watch to toggle ANC, Ambient Mode, and Gaming settings inside ASUS Armoury Crate.</string>
+</resources>
